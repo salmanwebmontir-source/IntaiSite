@@ -1,0 +1,23 @@
+# Environment dan password
+.env
+.env.*
+
+# Database dan backup
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.zip
+
+# Log
+*.log
+
+# Temporary files
+.tmp/
+temp/
+tmp/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
