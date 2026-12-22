@@ -60,7 +60,7 @@ if (!preg_match('/[0-9]/', $password)) {
 
 // Hash password.
 $passwordHash = password_hash(
-    'Dilarangmasuk1',
+    $password,
     PASSWORD_DEFAULT
 );
 
