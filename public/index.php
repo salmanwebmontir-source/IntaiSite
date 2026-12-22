@@ -457,7 +457,7 @@ $statistics = [
         <header class="topbar">
 
             <div>
-                <h1 class="page-title">Dashboard Overview</h1>
+                <h1 class="page-title">Dashboard</h1>
 
                 <div class="subtitle">
                     Monitor your websites performance in real-time.
