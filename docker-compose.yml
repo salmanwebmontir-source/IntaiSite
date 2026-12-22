@@ -2,7 +2,7 @@ services:
   app:
     build:
       context: .
-      dockerfile: docker/php/Docker
+      dockerfile: Dockerfile
     container_name: intaisite_app
     restart: unless-stopped
     ports:
@@ -25,7 +25,7 @@ services:
   monitor:
     build:
       context: .
-      dockerfile: docker/php/Docker
+      dockerfile: Dockerfile
     container_name: intaisite_monitor
     restart: unless-stopped
     command: ["php", "/var/www/app/scripts/monitor.php"]

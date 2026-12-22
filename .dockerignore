@@ -1,0 +1,11 @@
+# Only app/ and public/ are needed in the image
+*
+!app
+!public
+
+**/.env
+**/.env.*
+**/*.log
+**/*.sql
+**/.DS_Store
+**/Thumbs.db
