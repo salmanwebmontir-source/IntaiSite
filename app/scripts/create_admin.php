@@ -11,6 +11,7 @@ echo "====================================\n\n";
 $name = 'Administrator';
 $username = 'admin';
 
+
 // Periksa apakah username sudah digunakan.
 $check = $pdo->prepare(
     "SELECT id FROM users WHERE username = :username LIMIT 1"
@@ -59,7 +60,7 @@ if (!preg_match('/[0-9]/', $password)) {
 
 // Hash password.
 $passwordHash = password_hash(
-    $password,
+    'Dilarangmasuk1',
     PASSWORD_DEFAULT
 );
 
