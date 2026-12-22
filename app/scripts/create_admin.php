@@ -11,6 +11,7 @@ echo "====================================\n\n";
 $name = 'Administrator';
 $username = 'admin';
 
+
 // Periksa apakah username sudah digunakan.
 $check = $pdo->prepare(
     "SELECT id FROM users WHERE username = :username LIMIT 1"
